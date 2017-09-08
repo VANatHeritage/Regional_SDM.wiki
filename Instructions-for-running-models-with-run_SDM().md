@@ -30,7 +30,7 @@ If possible, set up a folder structure for your modeling project as below, so yo
 
 **Step 1**: Download latest scripts
 
-Open up the file **user_run_SDM.R** in from your local copy of the repository. If you have created the folder structure as above, edit the ***project_folder*** and ***model_species*** values in **user_run_SDM.R**. You will need to have created the ***model_species*** folders and sub-folders prior to running the script.
+Open up the file **user_run_SDM.R** in from your local copy of the repository. If you have created the folder structure as above, edit the ***project_folder*** and ***model_species*** values. You will need to have created the ***model_species*** folders and sub-folders prior to running the script.
 
 Also edit the path to the the **get_scripts.R** script, which is found in the main repository you downloaded prior to running.
 
