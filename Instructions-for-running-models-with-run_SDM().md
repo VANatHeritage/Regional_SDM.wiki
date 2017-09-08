@@ -1,5 +1,3 @@
-# Running a model using run_SDM() function.
-
 ## Prior to running
 
 Download the contents of this repository (from branch "dev") to your computer. Better yet, clone the repository to your computer, and then make sure to checkout the `dev` branch (`git checkout dev`).
