@@ -4,7 +4,7 @@ Download the contents of this repository (from branch "dev") to your computer. B
 
 ## Set up folder structure
 
-If possible, set up a folder structure for your modeling project as below, so you can make as few changes as possible to the modelling scripts. (Note that there are currently some hard-coded sub-folders in "databases", "env_vars", and "other_spatial" which you may need to manually change in user_run_SDM.R).
+If possible, set up a folder structure for your modeling project as below, so you can make as few changes as possible to the modelling scripts. (Note that there currently additional sub-folders found in "databases", "env_vars", and "other_spatial" which you may need to manually change in user_run_SDM.R, in the big "run_SDM()" call beginning around line 50.).
 
 **Folder structure**
 
@@ -60,12 +60,3 @@ If you want to run a second model for a species (e.g., with new variables), or c
 It is important to know with this method that if you're starting a run at step 4 or later, you'll need to specify the **model_rdata** argument with the file created during a previous model run. These are found in the folder `[project_folder]/outputs/[model_species]/rdata/` and have the naming pattern `[model_species]_[date]_[time].Rdata`, e.g. "parahera_20170908_091408.Rdata".
 
 Make sure to read the comments in this section, as there are specific instructions depending on what type of arguments you need to specify.
-
-
-
-
-
-
-
-
-
