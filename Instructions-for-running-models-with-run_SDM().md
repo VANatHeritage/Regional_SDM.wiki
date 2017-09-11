@@ -34,7 +34,7 @@ Open up the file **user_run_SDM.R** in from your local copy of the repository. I
 
 Also edit the path to the the **get_scripts.R** script, which is found in the main repository you downloaded prior to running.
 
-Make sure you're connected to the internet, and run through Step 1. This will download the latest scripts to the species' folder, which are used in the modelling process and will also serve as a record of the exact scripts that were used in the modelling process. If the downloading fails, you'll need to manually copy all the scripts in this repository to the folder indicated in the messages in the R console.
+Make sure you're connected to the internet, and run through Step 1. This will download the latest scripts to the species' folder, which are used in the modelling process and will also serve as a record of the exact scripts that were used in the modelling process. If the downloading fails, you'll need to manually copy all the scripts in this repository to the folder indicated in the R console messages.
 
 **Step 2**: Run a new model
 
