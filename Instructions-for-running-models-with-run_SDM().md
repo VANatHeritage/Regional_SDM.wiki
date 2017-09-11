@@ -30,7 +30,7 @@ If possible, set up a folder structure for your modeling project as below, so yo
 
 **Step 1**: Download latest scripts
 
-Open up the file **user_run_SDM.R** in from your local copy of the repository. If you have created the folder structure as above, edit the ***project_folder*** and ***model_species*** values. You will need to have created the ***model_species*** folders and sub-folders prior to running the script.
+Open up the file **user_run_SDM.R** in from your local copy of the repository. Once you have the folder structure set up as above for the model species, edit the ***project_folder*** and ***model_species*** values. You will need to have created the ***model_species*** sub-folders prior to running the script.
 
 Also edit the path to the the **get_scripts.R** script, which is found in the main repository you downloaded prior to running.
 
@@ -38,7 +38,7 @@ Make sure you're connected to the internet, and run through Step 1. This will do
 
 **Step 2**: Run a new model
 
-In this step, you'll need to just edit the settings you want for this model run. Within the run_SDM() call, you'll notice many arguments, but likely you only need to edit the values for non-path arguments, which include:
+In this step, you'll need to just edit the settings you want for this model run. Within the run_SDM() call, you'll likely only need to edit the values for non-path arguments, which include:
 
 - nm_db_file: the name of the SQLITE database for tracking model runs 
 - nm_bkgPts: the name of the background points shapefile
