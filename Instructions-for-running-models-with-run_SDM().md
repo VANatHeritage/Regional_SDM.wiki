@@ -30,7 +30,7 @@ If possible, set up a folder structure for your modeling project as below, so yo
 
 **Step 1**: Download latest scripts
 
-Open up the file **user_run_SDM.R** in from your local copy of the repository. Once you have the folder structure set up as above for the model species, edit the ***project_folder*** and ***model_species*** values. You will need to have created the ***model_species*** sub-folders prior to running the script.
+Open up the file **user_run_SDM.R** in from your local copy of the repository. Once you have the folder structure set up as above for the model species, edit the ***project_folder*** and ***model_species*** values. You will need to have created the ***model_species*** sub-folders prior to running the script, and placed the species polygon shapefile in the `[project_folder]/inputs/species/[model_species]/polygon_data` folder.
 
 Also edit the path to the the **get_scripts.R** script, which is found in the main repository you downloaded prior to running.
 
