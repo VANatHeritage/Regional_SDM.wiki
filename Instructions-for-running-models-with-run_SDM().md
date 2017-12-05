@@ -46,8 +46,6 @@ source("C:/git/Regional_SDM/get_scripts.R", local = TRUE)
 
 This script (`get_scripts.R`) will download the latest scripts to the species' folder, which are used in the modelling process and will also serve as a record of the exact scripts that were used in the modelling process, and are able to be updated with the same process. If the downloading fails, you'll need to manually copy all the scripts in this repository to the folder indicated in the R console messages.
 
-**Step 2**: Run a new model
-
 Now that scripts are downloaded, we need to reset `loc_scripts` to the newly created (or updated) script folder. *Note: `script_store` is output from the previous get_scripts.R process.*
 
 ```
@@ -62,7 +60,9 @@ setwd(loc_scripts)
 source("run_SDM.R")
 ```
 
-Now the a full new model run can be specified within the `run_SDM` function. 
+**Step 2**: Run a new model
+
+Now a new full model run can be specified within the `run_SDM` function. 
 
 ```
 run_SDM(
@@ -107,6 +107,17 @@ Those in **bold** should be checked every model run to make sure they are correc
 **Step 2 - alternate**
 
 If you want to run a second model for a species (e.g., with new variables), or continue an already started run, you do not need to specify all of the variables for run_SDM(), and you can use the template code in *Step 2-alt* of **user_run_SDM.R**. You'll still want to run through Step 1 before beginning this process. 
+
+For instance, to start a new model run at step 3, you could use the code:
+
+```
+run_SDM(
+ begin_step = "3",
+ loc_RDataOut = paste0(project_folder, "outputs/", model_species , "/rdata")
+)
+```
+
+This will reload the most recently used settings for the model run. You can specify any additional settings within this call if you'd like (e.g., `model_comments`, `metadata_comments`, etc). 
 
 It is important to know with this method that if you're starting a run at step 4 or later, you'll need to specify the **model_rdata** argument with the file created during a previous model run. These are found in the folder `[project_folder]/outputs/[model_species]/rdata/` and have the naming pattern `[model_species]_[date]_[time].Rdata`, e.g. "parahera_20170908_091408.Rdata".
 
